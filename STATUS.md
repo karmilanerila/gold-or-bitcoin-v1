@@ -4,7 +4,7 @@
 - Deadline: 2026-12-06T16:15:00Z (23:15 WIB 6 Dec 2026). Live check 23:25 WIB 5 Dec: `acceptingSubmissions: true`, status open, 20 submissions.
 - Entry (122 chars, 1 line): "Gold wins: when it fell 32% from its peak, central banks bought 321 tonnes; when Bitcoin fell, its ETFs sold $6.2 billion."
 - Pick: GOLD — mechanism: the dip buyer (central banks buy more as gold falls, 321t Q3) vs the exit queue (BTC ETFs −$6.2B Nov, $3.8B liquidated 5 Dec).
-- Commit: (filled after push)
+- Commit: `b29c911e4724f698c6f56101241b6ac96ab93bc6` (pushed to origin/main; this STATUS.md update is a follow-up commit)
 - Local verification: PASS — `node main.ts` run 2x with MAKEFUN_OUTPUT_DIR set, outputs byte-identical; 122 chars, 1 line, UTF-8, mode 0644; gate check (1–140 chars) enforced in code + read-back verify.
 
 ## Per-dimension local scores (1–5, Strict Judge)
